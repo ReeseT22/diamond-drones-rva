@@ -33,7 +33,7 @@ export async function localDatabase(folder, port) {
     throw new Error(`Cannot start PostgreSQL on port ${port}. Is the demo already running?\n${log}`);
   }
 
-  const pool = connect(url);
+  const pool = connect(url, { local: true });
   async function stop() {
     await pool.end();
     await server.stop();

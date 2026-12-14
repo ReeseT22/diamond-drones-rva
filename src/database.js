@@ -1,10 +1,13 @@
 import pg from 'pg';
 import { readFile } from 'node:fs/promises';
 
-export function connect(connectionString) {
+export function connect(connectionString, { local = false } = {}) {
   if (!connectionString) throw new Error('Set DATABASE_URL in .env or use npm run demo.');
   const pool = new pg.Pool({ connectionString, max: 5, connectionTimeoutMillis: 5000 });
-  pool.on('error', error => console.error('Idle database connection closed', error.code));
+  pool.on('error', error => {
+    if (local && error.code === '57P01') return; // The local demo is shutting down.
+    console.error('Idle database connection closed', error.code);
+  });
   return pool;
 }
 

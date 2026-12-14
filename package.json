@@ -9,7 +9,7 @@
     "start": "node --env-file-if-exists=.env src/server.js",
     "demo": "node scripts/demo.js",
     "db:setup": "node --env-file-if-exists=.env scripts/setup.js",
-    "db:report": "node --env-file-if-exists=.env scripts/report.js",
+    "db:report": "node scripts/report.js",
     "test": "node --test"
   },
   "dependencies": {
