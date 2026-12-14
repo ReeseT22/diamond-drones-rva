@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 500">
+  <!-- Local sample illustrations for the six prints in the catalog. -->
+  <defs>
+    <linearGradient id="sunset" x2="0" y2="1">
+      <stop stop-color="#e58658"/><stop offset="1" stop-color="#ffe2a7"/>
+    </linearGradient>
+    <linearGradient id="twilight" x2="0" y2="1">
+      <stop stop-color="#1d3159"/><stop offset=".52" stop-color="#5e638f"/><stop offset="1" stop-color="#ee9275"/>
+    </linearGradient>
+    <linearGradient id="tide" x2=".3" y2="1">
+      <stop stop-color="#e6955b"/><stop offset="1" stop-color="#6a5451"/>
+    </linearGradient>
+    <linearGradient id="mist" x2=".1" y2="1">
+      <stop stop-color="#8bbfc2"/><stop offset="1" stop-color="#f4e4b4"/>
+    </linearGradient>
+    <linearGradient id="deep" x2="0" y2="1">
+      <stop stop-color="#977c9a"/><stop offset="1" stop-color="#162940"/>
+    </linearGradient>
+    <pattern id="lights" width="14" height="17" patternUnits="userSpaceOnUse">
+      <path d="M1 1h4v4H1zM9 9h3v4H9z" fill="#f9cb80"/>
+    </pattern>
+    <pattern id="stars" width="206" height="119" patternUnits="userSpaceOnUse" fill="#e0eff7">
+      <circle cx="10" cy="13" r="1.4"/><circle cx="164" cy="24" r="1.1"/>
+      <circle cx="106" cy="63" r="1.6"/><circle cx="32" cy="69" r="1"/>
+      <circle cx="71" cy="99" r=".9"/><circle cx="180" cy="98" r=".8"/>
+    </pattern>
+    <path id="skyline" d="M0 285V250H55V202H93V240H132V189H150V173H176V226H195V164H203V147H216V129H220V147H235V164H242V210H267V172H307V191H325V108H331V99H372V108H379V206H398V144H440V151H451V193H463V161H491V141H510V122H515V141H538V222H566V172H604V235H621V197H650V232H685V213H709V246H750V285Z"/>
+    <path id="trees" d="M0 302V245Q20 229 32 236T66 221Q82 213 102 220Q108 197 141 210T187 212Q200 203 210 208T230 214Q243 196 271 210T299 205Q315 195 332 203Q365 179 384 208Q405 190 430 203Q439 209 454 204T488 211Q510 196 533 208Q548 191 585 214Q603 204 630 219Q662 201 683 222Q720 203 750 211V302Z"/>
+    <g id="bridge">
+      <path fill-rule="evenodd" d="M0 0H750V74H744Q690 -33 634 74H619Q565 -33 509 74H494Q440 -33 384 74H369Q315 -33 259 74H244Q190 -33 134 74H119Q65 -33 9 74H0Z"/>
+      <path d="M0 -5H750V-2H0ZM70 -25H73V0H70ZM320 -25H323V0H320ZM570 -25H573V0H570Z"/>
+    </g>
+    <g id="birds" fill="none" stroke="#233941" stroke-width="3" stroke-linecap="round">
+      <path d="M0 0q10 -3 15 6q5 -11 15 -9M44 16q7 -2 10 4q5 -8 12 -6M80 -14q6 0 10 6q3 -9 12 -7"/>
+    </g>
+    <path id="glint" d="M0 0h150l-45 4 28 4H28l34-5ZM-9 17H162L59 22ZM14 30l112 -3 -38 5 17 3H32ZM33 46H114L20 50ZM0 68H150L60 73ZM26 91H108L21 96ZM50 109H90L44 111Z"/>
+    <path id="ripples" d="M16 400h119l-57 4ZM37 417h60l-70 3ZM192 386h111l-88 3ZM332 447h163l-85 5ZM441 405h102l-40 4ZM479 380h93l-75 3ZM581 433h94l-30 3ZM607 415h127l-83 4ZM265 466h59l-38 3ZM140 436h142l-90 4Z"/>
+    <path id="ridge" d="M0 184Q85 112 172 147T342 138Q416 94 480 129T593 143Q675 102 750 140V315H0Z"/>
+  </defs>
+
+  <g id="golden-hour">
+    <path fill="url(#sunset)" d="M0 0H750V300H0Z"/>
+    <circle cx="563" cy="139" r="80" fill="#ffebb4"/>
+    <path fill="#f9bc81" d="M0 94L263 79L77 98L0 100ZM750 135L417 148L750 143Z"/>
+    <use href="#skyline" transform="translate(750 121) scale(-1 .52)" fill="#c07150"/>
+    <use href="#skyline" fill="#71484a"/>
+    <use href="#skyline" transform="translate(753 121) scale(-1 .63)" fill="#423941"/>
+    <path fill="url(#tide)" d="M0 279H750V500H0Z"/>
+    <use href="#glint" fill="#ffd786" transform="translate(488 285) scale(1 1.7)"/>
+    <use href="#bridge" transform="translate(0 313) skewY(-2)" fill="#2b3037"/>
+    <use href="#ripples" fill="#ffd28b" opacity=".85"/>
+    <path fill="#212e32" d="M0 362Q30 348 64 374Q90 362 127 392Q212 395 253 448Q370 468 463 500H0ZM750 385Q675 420 717 427L592 500H750Z"/>
+    <use href="#birds" transform="translate(83 79) scale(.7)"/>
+  </g>
+
+  <g id="james">
+    <path fill="url(#mist)" d="M0 0H750V204H0Z"/>
+    <circle cx="295" cy="108" r="46" fill="#fff1c6"/>
+    <use href="#ridge" fill="#739999"/>
+    <use href="#ridge" transform="translate(750 40) scale(-1 1)" fill="#50807b"/>
+    <path fill="#95c3bc" d="M0 195H750V500H0Z"/>
+    <path fill="#f7e7b7" opacity=".85" d="M215 197Q636 222 380 276Q182 319 480 370Q91 328 327 274Q620 218 215 197Z"/>
+    <path fill="#3e7462" d="M0 168Q515 180 412 216Q238 217 144 280L0 382ZM750 166Q605 169 409 184Q718 218 480 284Q267 339 750 391Z"/>
+    <path fill="#245955" d="M0 169Q96 222 260 228T145 301Q61 324 134 351T0 464ZM750 199Q666 200 557 279T750 365Z"/>
+    <path fill="#174540" d="M0 258Q145 278 144 302Q40 358 272 383Q480 421 319 500H0ZM750 283Q610 335 638 341L750 362Z"/>
+    <path fill="#56845d" d="M0 430Q186 446 154 500H0ZM750 401Q686 380 546 378T602 406Z"/>
+    <path fill="#163634" d="M750 350Q648 320 570 352Q738 365 635 423Q571 451 476 500H750ZM0 468L73 500H0Z"/>
+    <use href="#ripples" fill="#fff1c6" opacity=".5"/>
+    <use href="#birds" transform="translate(488 86) scale(.9)"/>
+  </g>
+
+  <g id="after-dark">
+    <path fill="url(#twilight)" d="M0 0H750V282H0Z"/>
+    <path fill="url(#stars)" d="M0 0H750V160H0Z"/>
+    <circle cx="170" cy="93" r="37" fill="#ffedc9"/>
+    <use href="#skyline" transform="translate(750 89) scale(-1 .65)" fill="#5c536f"/>
+    <use href="#skyline" fill="#22283f"/>
+    <use href="#skyline" fill="url(#lights)" opacity=".75"/>
+    <use href="#skyline" transform="translate(750 183) scale(-1 .37)" fill="#182339"/>
+    <path fill="url(#deep)" d="M0 275H750V500H0Z"/>
+    <use href="#skyline" transform="translate(0 550) scale(1 -1)" fill="#182339" opacity=".52"/>
+    <use href="#glint" transform="translate(118 278) scale(.7 1.44)" fill="#f4b28c"/>
+    <use href="#glint" transform="translate(331 278) scale(.3 1.65)" fill="#ed9a7c"/>
+    <use href="#glint" transform="translate(496 278) scale(.25 .95)" fill="#eeb790"/>
+    <use href="#bridge" transform="translate(0 331) scale(1 .8)" fill="#131f32"/>
+    <path stroke="#f9c287" stroke-dasharray="4 17" stroke-width="4" d="M0 329H750"/>
+    <use href="#ripples" fill="#d79088" opacity=".55"/>
+    <path fill="#0d1926" d="M0 397L58 405L151 463L302 500H0ZM750 360Q695 422 579 432Q433 468 375 500H750Z"/>
+  </g>
+
+  <g id="crossing">
+    <path fill="url(#mist)" d="M0 0H750V295H0Z"/>
+    <circle cx="453" cy="131" r="54" fill="#fffadd"/>
+    <use href="#skyline" fill="#8f9992" transform="translate(750 109) scale(-1 .54)"/>
+    <use href="#trees" fill="#47685f" transform="translate(0 48)"/>
+    <path fill="#77aaa6" d="M0 277H750V500H0Z"/>
+    <use href="#glint" transform="translate(373 279) scale(1 1.4)" fill="#f5deaa"/>
+    <use href="#bridge" transform="translate(0 198) skewY(6) scale(1 1.85)" fill="#4c4540"/>
+    <use href="#bridge" transform="translate(-9 197) skewY(6) scale(1 1.7)" fill="#b27b56"/>
+    <path fill="#273e39" d="M0 307Q71 321 100 380Q224 402 259 500H0ZM750 381L721 399L668 409L558 500H750Z"/>
+    <use href="#ripples" fill="#f8dfb1"/>
+    <use href="#birds" transform="translate(98 94)"/>
+  </g>
+
+  <g id="autumn">
+    <path fill="#f3cf92" d="M0 0H750V500H0Z"/>
+    <circle cx="215" cy="120" r="63" fill="#fff2ca"/>
+    <use href="#ridge" fill="#d6a875"/>
+    <use href="#ridge" transform="translate(750 50) scale(-1 1)" fill="#ca8046"/>
+    <use href="#trees" fill="#a74b30"/>
+    <use href="#trees" transform="translate(750 82) scale(-1 .96)" fill="#df923d"/>
+    <path fill="#414940" d="M0 192Q163 243 242 333Q402 208 750 245V500H0Z"/>
+    <path fill="#c06932" d="M750 235Q606 263 455 387L750 352ZM0 246Q180 356 299 500H0Z"/>
+    <path fill="#e2bf8e" d="M525 500C383 396 672 380 419 336Q239 316 349 285Q216 318 402 345C654 401 299 382 429 500Z"/>
+    <use href="#trees" transform="translate(0 164) skewY(5)" fill="#7f3a25"/>
+    <path fill="#263936" d="M0 320Q212 416 388 500H0ZM750 352Q633 372 523 500H750Z"/>
+    <use href="#birds" transform="translate(492 76) scale(.83)"/>
+  </g>
+
+  <g id="city">
+    <path fill="#e9be98" d="M0 0H750V500H0Z"/>
+    <circle cx="608" cy="89" r="47" fill="#ffedbd"/>
+    <use href="#ridge" fill="#a59d89" transform="translate(0 24) scale(1 .7)"/>
+    <use href="#skyline" fill="#6f7971" transform="translate(750 70) scale(-1 .55)"/>
+    <path fill="#6f7971" d="M0 226H750V332H0Z"/>
+    <use href="#skyline" fill="#304955" transform="translate(0 38)"/>
+    <use href="#skyline" fill="url(#lights)" opacity=".32" transform="translate(0 38)"/>
+    <use href="#skyline" fill="#b25d41" transform="translate(750 190) scale(-1 .82)"/>
+    <path fill="#f2cb9a" d="M0 338H750V500H0Z"/>
+    <path fill="#29454a" d="M0 262L285 369L425 500H0ZM750 235L398 356L549 500H750Z"/>
+    <path fill="#172f37" d="M0 357L180 389L313 500H0ZM750 325L552 399L628 500H750Z"/>
+    <path stroke="#bf7355" stroke-width="5" d="M334 338L490 500"/>
+    <use href="#birds" transform="translate(164 78) scale(.8)"/>
+  </g>
+</svg>

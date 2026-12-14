@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Print Shop · Diamond Drones RVA</title>
+  <link rel="stylesheet" href="/shop.css">
+  <script type="module" src="/shop.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="wrap row" aria-label="Store">
+      <a class="brand" href="https://diamonddronesrva.com/" aria-label="Diamond Drones RVA main website">
+        <svg viewBox="0 0 56 46" width="48" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true">
+          <path d="M3 15 15 3H41L53 15 28 43Z M3 15H53 M15 3 28 15 41 3 M16 15 28 43 40 15"/>
+        </svg>
+        <span>Diamond Drones<small>Richmond, VA</small></span>
+      </a>
+      <div class="row nav-buttons">
+        <button class="text-button" id="orders" hidden>Order log</button>
+        <button id="bag">
+          <svg width="17" height="19" viewBox="0 0 18 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M2 6H16L17 18H1ZM6 8V4a3 3 0 0 1 6 0v4"/>
+          </svg>
+          Bag (<span id="count">0</span>)
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="intro">
+      <div class="kicker">Metal prints</div>
+      <h1>The <em>Richmond</em> Collection</h1>
+      <p>Aerial views of the James River, downtown and beyond.</p>
+    </section>
+    <p id="notice" role="status" hidden></p>
+    <div class="row toolbar">
+      <div id="filters" role="group" aria-label="Filter prints"></div>
+      <span id="mode"></span>
+    </div>
+    <section id="prints" aria-label="Print catalog" aria-live="polite">Loading prints…</section>
+  </main>
+  <footer class="wrap row">
+    <span>Diamond Drones RVA &nbsp; / &nbsp; Sample illustrations and pricing</span>
+    <a href="https://diamonddronesrva.com/">Visit the main site</a>
+  </footer>
+
+  <dialog aria-labelledby="dialog-title">
+    <div class="row">
+      <h2 id="dialog-title"></h2>
+      <button class="close secondary" aria-label="Close" data-action="close">×</button>
+    </div>
+    <div id="panel"></div>
+    <p id="error" role="alert"></p>
+  </dialog>
+</body>
+</html>
