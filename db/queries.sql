@@ -1,5 +1,5 @@
 -- 1. Active inventory, including each size. The catalog view joins four tables.
-SELECT title, category, sku, price_cents / 100.0 AS dollars, stock
+SELECT title, category, sku, round(price_cents / 100.0, 2) AS dollars, stock
 FROM catalog
 ORDER BY title, short_in;
 
